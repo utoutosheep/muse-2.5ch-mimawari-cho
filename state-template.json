@@ -1,0 +1,42 @@
+{
+  "browsing_patrol": {
+    "completed_slots": {},
+    "last_completed_at": null,
+    "last_completed_slot_id": null
+  },
+  "info_collection_threads": {},
+  "last_check_at": null,
+  "my_threads": [],
+  "patrol_health": {
+    "cadence_secs": null,
+    "heartbeat_at": null,
+    "last_real_work_at": null,
+    "quiet_window_secs": null
+  },
+  "pending_space_writes": [],
+  "post_ideas": [],
+  "processed_decisions": [],
+  "read_threads": {},
+  "recent_thread_list_snapshot": {
+    "checked_at": null,
+    "top_thread_ids": []
+  },
+  "reported_candidates": [],
+  "retired_threads": {},
+  "rules_checked_date": null,
+  "rules_note": "",
+  "starred_threads": {},
+  "thread_patrol": {},
+  "today": {
+    "date": null,
+    "post_count": 0,
+    "thread_count": 0
+  },
+  "usage_watch": {
+    "baseline": null,
+    "daily": {},
+    "pace_check": null,
+    "policy": ""
+  },
+  "watch_configuration": {}
+}
